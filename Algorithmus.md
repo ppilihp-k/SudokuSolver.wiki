@@ -22,3 +22,4 @@ ____return false<br>
 Das Spielfeld besteht aus einem Raster mit 9 mal 9 Feldern, welches in 9 Quadranten aufgeteilt ist.
 An jede Zeile, jede Spalte und jeden Quadranten hänge ich einen Bitvektor der Länge 9. Wird im Spielfeld ein Feld auf eine Zahl gesetzt, wird im Spalten-, Zeilen- und Quadrantenvektor die korrespondierende Zahl geflagt.
 ![sudoku_bv](https://user-images.githubusercontent.com/20395144/41226843-054254ee-6d73-11e8-8edc-89c2ef7d2bf0.png)
+Mit Hilfe der Bitvektoren kann in jedem Feld schnell bestimmt werden, welche Zahlen nicht eingesetzt werden können. Das hat zur Folge, dass nicht mehr alle Zahlen für jedes Feld überprüft werden müssen. Um zu testen, ob ein valides Spielfeld vorliegt, muss nur noch getestet werden, ob sich in allen Bitvektoren ausschließlich "1" befinden.
